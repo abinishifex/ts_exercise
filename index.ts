@@ -1,16 +1,11 @@
-class Strorage<T> {
-    constructor(
-        public item: T
-    ){}
-
-showItem() {
-    console.log(this.item);
+function fetchCourse(): Promise<string> {
+    return Promise.resolve("TypeScript Course Loaded");
 }
 
+async function showCourse() {
+
+    const  result = await fetchCourse();
+    console.log(result);
 }
 
-const str = new Strorage<string>("myiphone");
-const str1 = new Strorage<number>("34");
-
-
-str.showItem();
+showCourse();

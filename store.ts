@@ -122,3 +122,22 @@ class Dog extends Animal{
 const dog = new Dog("Buchi", 3 , "German shepered");
 console.log(dog);
 dog.makeSound();
+
+// Generics]
+
+class Strorage<T> {
+    constructor(
+        public item: T
+    ){}
+
+showItem() {
+    console.log(this.item);
+}
+
+}
+
+const str = new Strorage<string>("myiphone");
+const str1 = new Strorage<number>("34");
+
+
+str.showItem();
